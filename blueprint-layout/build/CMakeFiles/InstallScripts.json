@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/novomat/blueprint-layout/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

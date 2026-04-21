@@ -1,0 +1,62 @@
+[
+{
+  "directory": "D:/novomat/blueprint-layout/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/novomat/blueprint-layout/include -g -std=gnu++17 -o CMakeFiles\\blueprint_core.dir\\src\\graph.cpp.obj -c D:\\novomat\\blueprint-layout\\src\\graph.cpp",
+  "file": "D:\\novomat\\blueprint-layout\\src\\graph.cpp",
+  "output": "CMakeFiles\\blueprint_core.dir\\src\\graph.cpp.obj"
+},
+{
+  "directory": "D:/novomat/blueprint-layout/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/novomat/blueprint-layout/include -g -std=gnu++17 -o CMakeFiles\\blueprint_core.dir\\src\\layout_algorithm.cpp.obj -c D:\\novomat\\blueprint-layout\\src\\layout_algorithm.cpp",
+  "file": "D:\\novomat\\blueprint-layout\\src\\layout_algorithm.cpp",
+  "output": "CMakeFiles\\blueprint_core.dir\\src\\layout_algorithm.cpp.obj"
+},
+{
+  "directory": "D:/novomat/blueprint-layout/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/novomat/blueprint-layout/include -g -std=gnu++17 -o CMakeFiles\\blueprint_core.dir\\src\\json_handler.cpp.obj -c D:\\novomat\\blueprint-layout\\src\\json_handler.cpp",
+  "file": "D:\\novomat\\blueprint-layout\\src\\json_handler.cpp",
+  "output": "CMakeFiles\\blueprint_core.dir\\src\\json_handler.cpp.obj"
+},
+{
+  "directory": "D:/novomat/blueprint-layout/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/novomat/blueprint-layout/include -IC:/msys64/ucrt64/bin/../include/gtkmm-3.0 -IC:/msys64/ucrt64/bin/../lib/gtkmm-3.0/include -IC:/msys64/ucrt64/bin/../include/atkmm-1.6 -IC:/msys64/ucrt64/bin/../lib/atkmm-1.6/include -IC:/msys64/ucrt64/bin/../include/gdkmm-3.0 -IC:/msys64/ucrt64/bin/../lib/gdkmm-3.0/include -IC:/msys64/ucrt64/bin/../include/giomm-2.4 -IC:/msys64/ucrt64/bin/../lib/giomm-2.4/include -IC:/msys64/ucrt64/bin/../include/gtk-3.0 -IC:/msys64/ucrt64/bin/../include/cairo -IC:/msys64/ucrt64/bin/../include/atk-1.0 -IC:/msys64/ucrt64/bin/../include/pangomm-1.4 -IC:/msys64/ucrt64/bin/../lib/pangomm-1.4/include -IC:/msys64/ucrt64/bin/../include/glibmm-2.4 -IC:/msys64/ucrt64/bin/../lib/glibmm-2.4/include -IC:/msys64/ucrt64/bin/../include/cairomm-1.0 -IC:/msys64/ucrt64/bin/../lib/cairomm-1.0/include -IC:/msys64/ucrt64/bin/../include/sigc++-2.0 -IC:/msys64/ucrt64/bin/../lib/sigc++-2.0/include -IC:/msys64/ucrt64/bin/../include/pango-1.0 -IC:/msys64/ucrt64/bin/../include/pixman-1 -IC:/msys64/ucrt64/bin/../include/fribidi -IC:/msys64/ucrt64/bin/../include/harfbuzz -IC:/msys64/ucrt64/bin/../include/freetype2 -IC:/msys64/ucrt64/bin/../include/gdk-pixbuf-2.0 -IC:/msys64/ucrt64/bin/../include/libpng16 -IC:/msys64/ucrt64/bin/../include/webp -IC:/msys64/ucrt64/bin/../include/glib-2.0 -IC:/msys64/ucrt64/bin/../lib/glib-2.0/include -g -std=gnu++17 -DLIBDEFLATE_DLL -o CMakeFiles\\blueprint_visualizer.dir\\src\\main.cpp.obj -c D:\\novomat\\blueprint-layout\\src\\main.cpp",
+  "file": "D:\\novomat\\blueprint-layout\\src\\main.cpp",
+  "output": "CMakeFiles\\blueprint_visualizer.dir\\src\\main.cpp.obj"
+},
+{
+  "directory": "D:/novomat/blueprint-layout/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/novomat/blueprint-layout/include -IC:/msys64/ucrt64/bin/../include/gtkmm-3.0 -IC:/msys64/ucrt64/bin/../lib/gtkmm-3.0/include -IC:/msys64/ucrt64/bin/../include/atkmm-1.6 -IC:/msys64/ucrt64/bin/../lib/atkmm-1.6/include -IC:/msys64/ucrt64/bin/../include/gdkmm-3.0 -IC:/msys64/ucrt64/bin/../lib/gdkmm-3.0/include -IC:/msys64/ucrt64/bin/../include/giomm-2.4 -IC:/msys64/ucrt64/bin/../lib/giomm-2.4/include -IC:/msys64/ucrt64/bin/../include/gtk-3.0 -IC:/msys64/ucrt64/bin/../include/cairo -IC:/msys64/ucrt64/bin/../include/atk-1.0 -IC:/msys64/ucrt64/bin/../include/pangomm-1.4 -IC:/msys64/ucrt64/bin/../lib/pangomm-1.4/include -IC:/msys64/ucrt64/bin/../include/glibmm-2.4 -IC:/msys64/ucrt64/bin/../lib/glibmm-2.4/include -IC:/msys64/ucrt64/bin/../include/cairomm-1.0 -IC:/msys64/ucrt64/bin/../lib/cairomm-1.0/include -IC:/msys64/ucrt64/bin/../include/sigc++-2.0 -IC:/msys64/ucrt64/bin/../lib/sigc++-2.0/include -IC:/msys64/ucrt64/bin/../include/pango-1.0 -IC:/msys64/ucrt64/bin/../include/pixman-1 -IC:/msys64/ucrt64/bin/../include/fribidi -IC:/msys64/ucrt64/bin/../include/harfbuzz -IC:/msys64/ucrt64/bin/../include/freetype2 -IC:/msys64/ucrt64/bin/../include/gdk-pixbuf-2.0 -IC:/msys64/ucrt64/bin/../include/libpng16 -IC:/msys64/ucrt64/bin/../include/webp -IC:/msys64/ucrt64/bin/../include/glib-2.0 -IC:/msys64/ucrt64/bin/../lib/glib-2.0/include -g -std=gnu++17 -DLIBDEFLATE_DLL -o CMakeFiles\\blueprint_visualizer.dir\\src\\visualizer.cpp.obj -c D:\\novomat\\blueprint-layout\\src\\visualizer.cpp",
+  "file": "D:\\novomat\\blueprint-layout\\src\\visualizer.cpp",
+  "output": "CMakeFiles\\blueprint_visualizer.dir\\src\\visualizer.cpp.obj"
+},
+{
+  "directory": "D:/novomat/blueprint-layout/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/novomat/blueprint-layout/include -isystem D:/novomat/blueprint-layout/third_party/googletest/googletest/include -isystem D:/novomat/blueprint-layout/third_party/googletest/googletest -g -std=gnu++17 -o CMakeFiles\\layout_tests.dir\\tests\\test_layout.cpp.obj -c D:\\novomat\\blueprint-layout\\tests\\test_layout.cpp",
+  "file": "D:\\novomat\\blueprint-layout\\tests\\test_layout.cpp",
+  "output": "CMakeFiles\\layout_tests.dir\\tests\\test_layout.cpp.obj"
+},
+{
+  "directory": "D:/novomat/blueprint-layout/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/novomat/blueprint-layout/third_party/googletest/googlemock/include -ID:/novomat/blueprint-layout/third_party/googletest/googlemock -isystem D:/novomat/blueprint-layout/third_party/googletest/googletest/include -isystem D:/novomat/blueprint-layout/third_party/googletest/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o third_party\\googletest\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c D:\\novomat\\blueprint-layout\\third_party\\googletest\\googlemock\\src\\gmock-all.cc",
+  "file": "D:\\novomat\\blueprint-layout\\third_party\\googletest\\googlemock\\src\\gmock-all.cc",
+  "output": "third_party\\googletest\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj"
+},
+{
+  "directory": "D:/novomat/blueprint-layout/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -isystem D:/novomat/blueprint-layout/third_party/googletest/googlemock/include -isystem D:/novomat/blueprint-layout/third_party/googletest/googlemock -isystem D:/novomat/blueprint-layout/third_party/googletest/googletest/include -isystem D:/novomat/blueprint-layout/third_party/googletest/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o third_party\\googletest\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c D:\\novomat\\blueprint-layout\\third_party\\googletest\\googlemock\\src\\gmock_main.cc",
+  "file": "D:\\novomat\\blueprint-layout\\third_party\\googletest\\googlemock\\src\\gmock_main.cc",
+  "output": "third_party\\googletest\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj"
+},
+{
+  "directory": "D:/novomat/blueprint-layout/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/novomat/blueprint-layout/third_party/googletest/googletest/include -ID:/novomat/blueprint-layout/third_party/googletest/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o third_party\\googletest\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c D:\\novomat\\blueprint-layout\\third_party\\googletest\\googletest\\src\\gtest-all.cc",
+  "file": "D:\\novomat\\blueprint-layout\\third_party\\googletest\\googletest\\src\\gtest-all.cc",
+  "output": "third_party\\googletest\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj"
+},
+{
+  "directory": "D:/novomat/blueprint-layout/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -isystem D:/novomat/blueprint-layout/third_party/googletest/googletest/include -isystem D:/novomat/blueprint-layout/third_party/googletest/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o third_party\\googletest\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c D:\\novomat\\blueprint-layout\\third_party\\googletest\\googletest\\src\\gtest_main.cc",
+  "file": "D:\\novomat\\blueprint-layout\\third_party\\googletest\\googletest\\src\\gtest_main.cc",
+  "output": "third_party\\googletest\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj"
+}
+]

@@ -1,0 +1,37 @@
+Start testing: Apr 22 00:37 Central European Daylight Time
+----------------------------------------------------------
+1/1 Testing: LayoutTests
+1/1 Test: LayoutTests
+Command: "D:/novomat/blueprint-layout/build/layout_tests.exe"
+Directory: D:/novomat/blueprint-layout/build
+"LayoutTests" start time: Apr 22 00:37 Central European Daylight Time
+Output:
+----------------------------------------------------------
+[==========] Running 4 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 3 tests from LayoutTest
+[ RUN      ] LayoutTest.SimpleLinearGraph
+[       OK ] LayoutTest.SimpleLinearGraph (0 ms)
+[ RUN      ] LayoutTest.BranchingGraph
+[       OK ] LayoutTest.BranchingGraph (0 ms)
+[ RUN      ] LayoutTest.NoOverlap
+[       OK ] LayoutTest.NoOverlap (0 ms)
+[----------] 3 tests from LayoutTest (0 ms total)
+
+[----------] 1 test from GraphTest
+[ RUN      ] GraphTest.BasicOperations
+[       OK ] GraphTest.BasicOperations (0 ms)
+[----------] 1 test from GraphTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 2 test suites ran. (0 ms total)
+[  PASSED  ] 4 tests.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"LayoutTests" end time: Apr 22 00:37 Central European Daylight Time
+"LayoutTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 22 00:37 Central European Daylight Time

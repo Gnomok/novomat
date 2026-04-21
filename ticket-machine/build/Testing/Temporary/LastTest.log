@@ -1,0 +1,41 @@
+Start testing: Apr 21 20:27 Central European Daylight Time
+----------------------------------------------------------
+1/1 Testing: ChangeAlgorithmTests
+1/1 Test: ChangeAlgorithmTests
+Command: "D:/novomat/ticket-machine/build/Debug/change_tests.exe"
+Directory: D:/novomat/ticket-machine/build
+"ChangeAlgorithmTests" start time: Apr 21 20:27 Central European Daylight Time
+Output:
+----------------------------------------------------------
+[==========] Running 6 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from ChangeAlgorithmTest
+[ RUN      ] ChangeAlgorithmTest.BasicChange
+[       OK ] ChangeAlgorithmTest.BasicChange (0 ms)
+[ RUN      ] ChangeAlgorithmTest.NoChangeNeeded
+[       OK ] ChangeAlgorithmTest.NoChangeNeeded (0 ms)
+[ RUN      ] ChangeAlgorithmTest.CannotGiveChange
+[       OK ] ChangeAlgorithmTest.CannotGiveChange (0 ms)
+[ RUN      ] ChangeAlgorithmTest.LargeChange
+[       OK ] ChangeAlgorithmTest.LargeChange (0 ms)
+[----------] 4 tests from ChangeAlgorithmTest (0 ms total)
+
+[----------] 2 tests from TicketPurchaseTest
+[ RUN      ] TicketPurchaseTest.SuccessfulPurchase
+[       OK ] TicketPurchaseTest.SuccessfulPurchase (2 ms)
+[ RUN      ] TicketPurchaseTest.InsufficientPayment
+[       OK ] TicketPurchaseTest.InsufficientPayment (0 ms)
+[----------] 2 tests from TicketPurchaseTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 2 test suites ran. (3 ms total)
+[  PASSED  ] 6 tests.
+<end of output>
+Test time =   0.42 sec
+----------------------------------------------------------
+Test Passed.
+"ChangeAlgorithmTests" end time: Apr 21 20:27 Central European Daylight Time
+"ChangeAlgorithmTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 21 20:27 Central European Daylight Time

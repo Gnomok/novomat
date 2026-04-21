@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/novomat/ticket-machine/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate"
+		},
+		{
+			"file" : "D:/novomat/ticket-machine/build/_deps/googletest-subbuild/CMakeFiles/e7eea398ed3e863ea2b7a6fcb67b3410/googletest-populate.rule"
+		},
+		{
+			"file" : "D:/novomat/ticket-machine/build/_deps/googletest-subbuild/CMakeFiles/9407a5553210474195f32846fd697f14/googletest-populate-complete.rule"
+		},
+		{
+			"file" : "D:/novomat/ticket-machine/build/_deps/googletest-subbuild/CMakeFiles/a50c3815c8810b838e8cf95554115512/googletest-populate-build.rule"
+		},
+		{
+			"file" : "D:/novomat/ticket-machine/build/_deps/googletest-subbuild/CMakeFiles/a50c3815c8810b838e8cf95554115512/googletest-populate-configure.rule"
+		},
+		{
+			"file" : "D:/novomat/ticket-machine/build/_deps/googletest-subbuild/CMakeFiles/a50c3815c8810b838e8cf95554115512/googletest-populate-download.rule"
+		},
+		{
+			"file" : "D:/novomat/ticket-machine/build/_deps/googletest-subbuild/CMakeFiles/a50c3815c8810b838e8cf95554115512/googletest-populate-install.rule"
+		},
+		{
+			"file" : "D:/novomat/ticket-machine/build/_deps/googletest-subbuild/CMakeFiles/a50c3815c8810b838e8cf95554115512/googletest-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/novomat/ticket-machine/build/_deps/googletest-subbuild/CMakeFiles/a50c3815c8810b838e8cf95554115512/googletest-populate-patch.rule"
+		},
+		{
+			"file" : "D:/novomat/ticket-machine/build/_deps/googletest-subbuild/CMakeFiles/a50c3815c8810b838e8cf95554115512/googletest-populate-test.rule"
+		},
+		{
+			"file" : "D:/novomat/ticket-machine/build/_deps/googletest-subbuild/CMakeFiles/a50c3815c8810b838e8cf95554115512/googletest-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"googletest-populate"
+		],
+		"name" : "googletest-populate"
+	}
+}

@@ -1,0 +1,27 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/ticket-machine/third_party/googletest/googletest/include",
+                "${workspaceFolder}/blueprint-layout/include",
+                "${workspaceFolder}/blueprint-layout/src",
+                "C:/msys64/ucrt64/include/**",
+                "C:/msys64/ucrt64/lib/**/include"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "windowsSdkVersion": "10.0.26100.0",
+            "compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
+            "compileCommands": "${workspaceFolder}/blueprint-layout/build/compile_commands.json",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}

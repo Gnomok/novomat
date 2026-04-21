@@ -1,0 +1,62 @@
+[
+{
+  "directory": "D:/novomat/log-analyzer/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -ID:/novomat/log-analyzer/include -g -std=gnu++17 -o CMakeFiles\\log_core.dir\\src\\log_entry.cpp.obj -c D:\\novomat\\log-analyzer\\src\\log_entry.cpp",
+  "file": "D:\\novomat\\log-analyzer\\src\\log_entry.cpp",
+  "output": "CMakeFiles\\log_core.dir\\src\\log_entry.cpp.obj"
+},
+{
+  "directory": "D:/novomat/log-analyzer/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -ID:/novomat/log-analyzer/include -g -std=gnu++17 -o CMakeFiles\\log_core.dir\\src\\log_parser.cpp.obj -c D:\\novomat\\log-analyzer\\src\\log_parser.cpp",
+  "file": "D:\\novomat\\log-analyzer\\src\\log_parser.cpp",
+  "output": "CMakeFiles\\log_core.dir\\src\\log_parser.cpp.obj"
+},
+{
+  "directory": "D:/novomat/log-analyzer/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -ID:/novomat/log-analyzer/include -g -std=gnu++17 -o CMakeFiles\\log_core.dir\\src\\query_engine.cpp.obj -c D:\\novomat\\log-analyzer\\src\\query_engine.cpp",
+  "file": "D:\\novomat\\log-analyzer\\src\\query_engine.cpp",
+  "output": "CMakeFiles\\log_core.dir\\src\\query_engine.cpp.obj"
+},
+{
+  "directory": "D:/novomat/log-analyzer/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -ID:/novomat/log-analyzer/include -g -std=gnu++17 -o CMakeFiles\\log_analyzer.dir\\src\\main.cpp.obj -c D:\\novomat\\log-analyzer\\src\\main.cpp",
+  "file": "D:\\novomat\\log-analyzer\\src\\main.cpp",
+  "output": "CMakeFiles\\log_analyzer.dir\\src\\main.cpp.obj"
+},
+{
+  "directory": "D:/novomat/log-analyzer/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -ID:/novomat/log-analyzer/include -isystem D:/novomat/log-analyzer/third_party/googletest/googletest/include -isystem D:/novomat/log-analyzer/third_party/googletest/googletest -g -std=gnu++17 -o CMakeFiles\\log_parser_tests.dir\\tests\\test_parser.cpp.obj -c D:\\novomat\\log-analyzer\\tests\\test_parser.cpp",
+  "file": "D:\\novomat\\log-analyzer\\tests\\test_parser.cpp",
+  "output": "CMakeFiles\\log_parser_tests.dir\\tests\\test_parser.cpp.obj"
+},
+{
+  "directory": "D:/novomat/log-analyzer/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -ID:/novomat/log-analyzer/include -isystem D:/novomat/log-analyzer/third_party/googletest/googletest/include -isystem D:/novomat/log-analyzer/third_party/googletest/googletest -g -std=gnu++17 -o CMakeFiles\\log_query_tests.dir\\tests\\test_query.cpp.obj -c D:\\novomat\\log-analyzer\\tests\\test_query.cpp",
+  "file": "D:\\novomat\\log-analyzer\\tests\\test_query.cpp",
+  "output": "CMakeFiles\\log_query_tests.dir\\tests\\test_query.cpp.obj"
+},
+{
+  "directory": "D:/novomat/log-analyzer/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -ID:/novomat/log-analyzer/third_party/googletest/googlemock/include -ID:/novomat/log-analyzer/third_party/googletest/googlemock -isystem D:/novomat/log-analyzer/third_party/googletest/googletest/include -isystem D:/novomat/log-analyzer/third_party/googletest/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o third_party\\googletest\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c D:\\novomat\\log-analyzer\\third_party\\googletest\\googlemock\\src\\gmock-all.cc",
+  "file": "D:\\novomat\\log-analyzer\\third_party\\googletest\\googlemock\\src\\gmock-all.cc",
+  "output": "third_party\\googletest\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj"
+},
+{
+  "directory": "D:/novomat/log-analyzer/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -isystem D:/novomat/log-analyzer/third_party/googletest/googlemock/include -isystem D:/novomat/log-analyzer/third_party/googletest/googlemock -isystem D:/novomat/log-analyzer/third_party/googletest/googletest/include -isystem D:/novomat/log-analyzer/third_party/googletest/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o third_party\\googletest\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c D:\\novomat\\log-analyzer\\third_party\\googletest\\googlemock\\src\\gmock_main.cc",
+  "file": "D:\\novomat\\log-analyzer\\third_party\\googletest\\googlemock\\src\\gmock_main.cc",
+  "output": "third_party\\googletest\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj"
+},
+{
+  "directory": "D:/novomat/log-analyzer/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -ID:/novomat/log-analyzer/third_party/googletest/googletest/include -ID:/novomat/log-analyzer/third_party/googletest/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o third_party\\googletest\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c D:\\novomat\\log-analyzer\\third_party\\googletest\\googletest\\src\\gtest-all.cc",
+  "file": "D:\\novomat\\log-analyzer\\third_party\\googletest\\googletest\\src\\gtest-all.cc",
+  "output": "third_party\\googletest\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj"
+},
+{
+  "directory": "D:/novomat/log-analyzer/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -isystem D:/novomat/log-analyzer/third_party/googletest/googletest/include -isystem D:/novomat/log-analyzer/third_party/googletest/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o third_party\\googletest\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c D:\\novomat\\log-analyzer\\third_party\\googletest\\googletest\\src\\gtest_main.cc",
+  "file": "D:\\novomat\\log-analyzer\\third_party\\googletest\\googletest\\src\\gtest_main.cc",
+  "output": "third_party\\googletest\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj"
+}
+]

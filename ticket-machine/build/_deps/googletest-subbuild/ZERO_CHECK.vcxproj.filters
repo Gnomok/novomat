@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\novomat\ticket-machine\build\_deps\googletest-subbuild\CMakeFiles\e7eea398ed3e863ea2b7a6fcb67b3410\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{DE2C2DFD-EECF-3560-9E67-0469869DA2C3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

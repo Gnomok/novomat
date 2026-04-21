@@ -1,0 +1,75 @@
+Start testing: Apr 22 01:12 Central European Daylight Time
+----------------------------------------------------------
+1/2 Testing: LogParserTests
+1/2 Test: LogParserTests
+Command: "D:/novomat/log-analyzer/build/log_parser_tests.exe"
+Directory: D:/novomat/log-analyzer/build
+"LogParserTests" start time: Apr 22 01:12 Central European Daylight Time
+Output:
+----------------------------------------------------------
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from ParserTest
+[ RUN      ] ParserTest.ParseValidLine
+[       OK ] ParserTest.ParseValidLine (1 ms)
+[ RUN      ] ParserTest.ParseError
+[       OK ] ParserTest.ParseError (0 ms)
+[ RUN      ] ParserTest.ParseWarning
+[       OK ] ParserTest.ParseWarning (0 ms)
+[ RUN      ] ParserTest.InvalidFormat
+[       OK ] ParserTest.InvalidFormat (0 ms)
+[ RUN      ] ParserTest.EmptyLine
+[       OK ] ParserTest.EmptyLine (0 ms)
+[ RUN      ] ParserTest.MessageWithSpecialChars
+[       OK ] ParserTest.MessageWithSpecialChars (0 ms)
+[----------] 6 tests from ParserTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (2 ms total)
+[  PASSED  ] 6 tests.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"LogParserTests" end time: Apr 22 01:12 Central European Daylight Time
+"LogParserTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: LogQueryTests
+2/2 Test: LogQueryTests
+Command: "D:/novomat/log-analyzer/build/log_query_tests.exe"
+Directory: D:/novomat/log-analyzer/build
+"LogQueryTests" start time: Apr 22 01:12 Central European Daylight Time
+Output:
+----------------------------------------------------------
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from QueryEngineTest
+[ RUN      ] QueryEngineTest.FilterBySource
+[       OK ] QueryEngineTest.FilterBySource (1 ms)
+[ RUN      ] QueryEngineTest.FilterByLevel
+[       OK ] QueryEngineTest.FilterByLevel (0 ms)
+[ RUN      ] QueryEngineTest.FilterByMessage
+[       OK ] QueryEngineTest.FilterByMessage (0 ms)
+[ RUN      ] QueryEngineTest.FilterByTimeRange
+[       OK ] QueryEngineTest.FilterByTimeRange (0 ms)
+[ RUN      ] QueryEngineTest.CombinedFilter
+[       OK ] QueryEngineTest.CombinedFilter (0 ms)
+[ RUN      ] QueryEngineTest.NoMatches
+[       OK ] QueryEngineTest.NoMatches (0 ms)
+[ RUN      ] QueryEngineTest.EmptyFilter
+[       OK ] QueryEngineTest.EmptyFilter (0 ms)
+[----------] 7 tests from QueryEngineTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (2 ms total)
+[  PASSED  ] 7 tests.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"LogQueryTests" end time: Apr 22 01:12 Central European Daylight Time
+"LogQueryTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 22 01:12 Central European Daylight Time

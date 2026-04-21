@@ -1,0 +1,22 @@
+# ninja log v7
+61	3131	7985139620000000	CMakeFiles/blueprint_core.dir/src/graph.cpp.obj	402194bbb549c60d
+77	3196	7985139620000000	CMakeFiles/blueprint_core.dir/src/layout_algorithm.cpp.obj	4d2763de807442eb
+37	4709	7985127920000000	CMakeFiles/blueprint_visualizer.dir/src/main.cpp.obj	41b970b43b5b3fd0
+45	4657	7985127920000000	CMakeFiles/blueprint_visualizer.dir/src/visualizer.cpp.obj	a387037188942e
+87	3075	7985139620000000	CMakeFiles/blueprint_core.dir/src/json_handler.cpp.obj	6e067fda80dd44a8
+3197	3924	7985139640000000	libblueprint_core.a	96833ee29e658d33
+4	2130	7985143560000000	build.ninja	208a30865392554c
+4	2130	7985124860000000	D:/novomat/blueprint-layout/build/cmake_install.cmake	208a30865392554c
+4	2130	7985124860000000	D:/novomat/blueprint-layout/build/CTestTestfile.cmake	208a30865392554c
+14	41	7985127917000000	clean	7cad43144eea5c8
+1259	1571	7985130000000000	blueprint_visualizer.exe	47a2bae8b371c15
+99	3160	7985139620000000	third_party/googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	f2d7b5e19df50b7a
+112	3654	7985139620000000	CMakeFiles/layout_tests.dir/tests/test_layout.cpp.obj	abf80c272f22097a
+49	10948	7985139599900000	third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	b98c2b7d6e2f5bbe
+10949	12716	7985139720000000	lib/libgtest.a	8c9bfed5cdad592a
+12716	13166	7985139740000000	lib/libgtest_main.a	1fccfc089d0ab8a7
+13166	13948	7985139740000000	layout_tests.exe	594b659c975d169c
+40	1491	7985143560000000	build.ninja	efd9608c63002067
+40	4162	7985143580000000	CMakeFiles/blueprint_visualizer.dir/src/visualizer.cpp.obj	752838b9a8ff4e9e
+31	4349	7985143545400000	CMakeFiles/blueprint_visualizer.dir/src/main.cpp.obj	98c146d819002c63
+4349	4733	7985143620000000	blueprint_visualizer.exe	457e543251295464

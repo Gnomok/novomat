@@ -1,0 +1,4 @@
+LogTests 0 0
+LogParserTests 2 0.0148412
+LogQueryTests 2 0.0099581
+---

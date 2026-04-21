@@ -1,0 +1,16 @@
+# ninja log v7
+32	955	7985161980000000	CMakeFiles/log_core.dir/src/log_parser.cpp.obj	38dc5ce6d2644d4
+23	872	7985161973400000	CMakeFiles/log_core.dir/src/log_entry.cpp.obj	96b4234ef7f323f1
+49	1596	7985159400000000	CMakeFiles/log_analyzer.dir/src/main.cpp.obj	5b857a5d524c9c1
+40	1614	7985159400000000	CMakeFiles/log_core.dir/src/query_engine.cpp.obj	268bd366e38f8e4f
+955	1495	7985162000000000	liblog_core.a	d86b1ca0528de1a3
+73	3129	7985161060000000	third_party/googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	cbdf7934d0d90966
+83	3562	7985161060000000	CMakeFiles/log_tests.dir/tests/test_parser.cpp.obj	c174db299cce11fe
+93	3746	7985161060000000	CMakeFiles/log_tests.dir/tests/test_query.cpp.obj	a235b6beae796066
+32	12095	7985161054000000	third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	c83a1d36619e0836
+39	1943	7985161980000000	lib/libgtest.a	8c9bfed5cdad592a
+1943	2190	7985162000000000	lib/libgtest_main.a	1fccfc089d0ab8a7
+39	1850	7985162835100000	CMakeFiles/log_parser_tests.dir/tests/test_parser.cpp.obj	bc8b82b4acc4ef7c
+48	2004	7985162840000000	CMakeFiles/log_query_tests.dir/tests/test_query.cpp.obj	5acf04ebcf3f18bf
+1851	2706	7985162860000000	log_parser_tests.exe	7d177376ba80cf6
+2009	2817	7985162860000000	log_query_tests.exe	77b16eccac1b56e9

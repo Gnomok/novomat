@@ -1,0 +1,13 @@
+{
+  "nodes": [
+    { "id": 1, "name": "Event BeginPlay", "x": 100, "y": 100 },
+    { "id": 2, "name": "Branch", "x": 450, "y": 100 },
+    { "id": 3, "name": "Play Sound (True)", "x": 800, "y": 100 },
+    { "id": 4, "name": "Spawn Actor (False)", "x": 800, "y": 280 }
+  ],
+  "edges": [
+    { "from": 1, "to": 2 },
+    { "from": 2, "to": 3 },
+    { "from": 2, "to": 4 }
+  ]
+}
